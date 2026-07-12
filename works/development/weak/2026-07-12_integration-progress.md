@@ -20,12 +20,12 @@
 ## 完了した移植
 
 - コミット1(骨格5ファイル、ハッシュ: 46091c9): `works/development/README.md`、`strong/README.md`、`weak/README.md`、`weak/hooks/README.md`、本ファイル。既存ファイルへの変更なし
-- コミット2(本コミット): strong 5ファイル(`development_policy.md`、`development_workflow.md`、`review_policy.md`、`testing_policy.md`、`boundaries.md`)を移植。approval_boundaries.md は boundaries.md にリネーム(判断2)、Drafting vs. Delivery をインライン化(判断3)、整合性レビューを works/development 限定に再設計(判断7)。`strong/README.md` の見出しを「ファイル一覧と読む順序」へ変更
+- コミット2(strong 5ファイル、ハッシュ: fb98bfd): `development_policy.md`、`development_workflow.md`、`review_policy.md`、`testing_policy.md`、`boundaries.md` を移植。approval_boundaries.md は boundaries.md にリネーム(判断2)、Drafting vs. Delivery をインライン化(判断3)、整合性レビューを works/development 限定に再設計(判断7)。`strong/README.md` の見出しを「ファイル一覧と読む順序」へ変更
+- コミット3(本コミット): weak 背景ノート6件、weak/decisions 7件を原文のまま移植(参照先の一部を統合注記として追記)。旧リポジトリ固有の決定記録3件(starter-kit-migration、agents-entry-point、language-policy)を `works/development/weak/decisions/` へ凍結記録として保存(判断8)。未決の inbox 候補1件(quality-evidence-tooling)を work-kit `inbox/` へ移植し、現行パス・用語へ意味調整(判断6)
 
 ## 未移植のファイル
 
-- weak 背景ノート6件、weak/decisions 7件+旧リポジトリ固有決定3件の凍結、inbox 候補1件(コミット3)
-- examples/ai-driven-dev-starter-kit/ 一式+tools 2件、docs/conversion 3件の凍結(コミット4)
+- examples/ai-driven-dev-starter-kit/ 一式+tools 2件、docs/conversion 3件(migration_map・core_feedback・language_policy)の凍結(コミット4)
 - README.md 最小更新、AGENTS.md / CLAUDE.md 新規、採用の決定記録(コミット5)
 - 参照整合の grep 全数確認と development 限定の整合性レビュー実施(コミット6)
 - inbox 候補化(C-1、C-3〜C-8、全体版整合性レビュー)、統合の決定記録、残課題整理(コミット7)
@@ -42,18 +42,26 @@
 
 - (解消済み・コミット2)`strong/README.md` の見出し「追加予定のファイルと読む順序」は、strong 5ファイルの
   実体追加とあわせて「ファイル一覧と読む順序」へ変更した
-- コミット2で追加した strong ファイルは、次の後続コミットで作成予定のファイル・ディレクトリを先行参照している。
+- (解消済み・コミット3)`works/development/weak/decisions/` の決定記録と `weak/2026-07-04_*.md` の背景ノートは
+  コミット3で作成済み。development_workflow.md・review_policy.md・boundaries.md からの参照は解消した
+- コミット3で移植した背景ノート・決定記録は、次の後続コミットで配置予定のファイルを先行参照している(統合注記に明記済み)。
   統合途中で停止した場合、これらの参照先は未作成である:
-  - `works/development/weak/decisions/` の決定記録(コミット3で作成。参照元: development_workflow.md の
-    製造前チェック、review_policy.md の整合性レビュー、boundaries.md の承認記録)
-  - `works/development/weak/2026-07-04_*.md` の背景ノート(コミット3で作成。参照元: development_policy.md の出典)
-  - `examples/ai-driven-dev-starter-kit/`(コミット4で作成。参照元: review_policy.md の参考資料)
+  - `works/development/weak/2026-07-04_migration-map.md`(コミット4で配置予定。参照元: 背景ノート5件、
+    決定記録2件〔context-integrity-review-adoption、traceability-purpose〕、凍結記録1件〔starter-kit-migration〕、
+    inbox 候補1件)
+  - `works/development/weak/2026-07-04_core-feedback.md`(コミット4で配置予定。参照元: 背景ノート1件
+    〔starter-kit-docs-context-origin〕、決定記録2件〔approval-record-location、traceability-purpose〕、
+    凍結記録1件〔starter-kit-migration〕、inbox 候補1件)
+  - `works/development/weak/2026-07-04_language-policy.md`(コミット4で配置予定。参照元: 凍結記録1件
+    〔language-policy〕)
+  - `examples/ai-driven-dev-starter-kit/`(コミット4で作成。参照元: review_policy.md の参考資料、
+    inbox 候補1件の tools 配置先)
   - `AGENTS.md`・`CLAUDE.md`(コミット5で作成予定。review_policy.md では「存在する場合」と表記しており
-    参照切れにはならない)
+    参照切れにはならない。凍結記録1件〔agents-entry-point〕はコミット5の新規決定を注記で予告済み)
 
 ## 次に再開する場所
 
-- コミット3「weak 資料・開発固有 decisions の移植」の変更対象提示から
+- コミット4「examples・移行履歴の整理」の変更対象提示から
 
 ## 確認・テストが必要な項目
 
