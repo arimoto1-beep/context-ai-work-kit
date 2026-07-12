@@ -1,5 +1,6 @@
 # 更新候補: boundaries.md の境界カテゴリ名が core/02 の正本名と不一致
 
+- **処理済み: 採用(2026-07-13)。境界一覧1列目の3行を core/02 の正本名へ修正(表の1列目に限定。「strong context」の全体用語統一と core への Drafting vs. Delivery 追補は本件と切り離し、後者は `inbox/2026-07-12_core-drafting-vs-delivery.md` として未決のまま)。判断記録: `works/development/weak/decisions/2026-07-13_premerge-strong-updates.md`。削除は人間が行う**
 - 種類: 陳腐化
 - 対象: works/development/strong/boundaries.md(境界一覧の1列目)
 - きっかけ: 統合コミット6の works/development 限定整合性レビュー(観点5: 命名・用語の一致)。boundaries.md の境界一覧は1列目を「core のカテゴリ」としているが、6行のうち3行が core/02_boundaries.md の正本のカテゴリ名と一致しない。旧英語版 core(experimental copy)のカテゴリ名の訳語が残っているため。

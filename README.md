@@ -61,6 +61,7 @@ works/                    # 業務別コンテキスト(1業務1ディレクト�
     weak/                 #   過去判断・メモ・未決事項
       hooks/              #   context hook(→ core/04_context_hooks.md)
   development/            #   業務例: ソフトウェア開発(strong/・weak/)
+  note_article/           #   業務例: note記事作成(strong/・weak/・drafts/)
 examples/                 # 参考資産(旧キット原文など。従う context ではない)
 decisions/                # キット全体・core・リポジトリ運用に関する判断記録
 inbox/                    # AIが返した更新候補の受け皿(人間が処理する)

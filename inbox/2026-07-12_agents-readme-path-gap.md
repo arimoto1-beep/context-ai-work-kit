@@ -1,5 +1,6 @@
 # 更新候補: AGENTS.md の読み順が前提とする README が works/note_article に存在しない
 
+- **処理済み: 採用・案A(2026-07-13)。works/note_article/README.md と strong/README.md を新規作成。判断記録: `works/note_article/weak/decisions/2026-07-13_readme_addition.md`。削除は人間が行う**
 - 種類: 矛盾
 - 対象: works/note_article/(README.md・strong/README.md の新規)または AGENTS.md
 - きっかけ: 統合コミット6の works/development 限定整合性レビュー(観点3: ポインタの導線)。AGENTS.md の読み順ステップ3「各 works/<業務名>/README.md を読む」・ステップ4「各 works/<業務名>/strong/README.md を読み」を works/note_article に適用すると、両ファイルとも存在せず到達できない(note_article は works/_template 導入前に作られた構成のため)。works/development 側は両方存在し、手順どおり到達できる。
