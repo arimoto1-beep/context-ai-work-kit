@@ -15,8 +15,13 @@
 
 このディレクトリの `AGENTS.md` は、旧スターターキットの構成をそのまま保存したものです。
 
-- 旧スターターキット自身の入口として書かれたものであり、`context-ai-work-kit` 全体の入口ではありません。現時点(2026-07-12 統合コミット4)でのリポジトリ全体の入口はルート `README.md` です。業務中立の `AGENTS.md`・`CLAUDE.md` はコミット5で追加予定です(追加後、この節の説明は現在形に更新します)。
-- この example 配下のファイルを参照・変更する作業に限り、そのサブツリー用の参考 context として扱います。それ以外の作業(`works/development/` 等)では従う対象にしません。
+- 旧「AI駆動開発スターターキット」を原文のまま保存した参考資産であり、現行 `context-ai-work-kit` のルールの
+  正本ではありません。`context-ai-work-kit` の AI 作業者向け主入口はルート `AGENTS.md` です
+  (`CLAUDE.md` はそこへの最小ポインタ、`README.md` はリポジトリの目的・思想・構成の説明。2026-07-12
+  コミット5で追加。決定記録: `decisions/2026-07-12_agents-entry-point-adoption.md`)。
+- `examples/ai-driven-dev-starter-kit/` 配下を調査・変更する作業でも、この `AGENTS.md` の内容は
+  旧キットの構成や意図を理解するための参考 context として扱います。内容がルート `AGENTS.md`・`core/`・
+  現在の `works/development/strong/` と矛盾する場合は、現行のルート・core・works 側を優先します。
 - 本体は変更していません。
 
 ## 原文一式から除外したもの

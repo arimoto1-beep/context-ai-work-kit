@@ -60,12 +60,19 @@ works/                    # 業務別コンテキスト(1業務1ディレクト�
     strong/               #   判断基準・禁止事項・境界・進め方
     weak/                 #   過去判断・メモ・未決事項
       hooks/              #   context hook(→ core/04_context_hooks.md)
+  development/            #   業務例: ソフトウェア開発(strong/・weak/)
+examples/                 # 参考資産(旧キット原文など。従う context ではない)
 decisions/                # キット全体・core・リポジトリ運用に関する判断記録
 inbox/                    # AIが返した更新候補の受け皿(人間が処理する)
 ```
 
 業務固有の判断記録は `works/<業務名>/weak/decisions/`、キット全体に関わる
 判断記録は `decisions/` に置きます(→ `core/03_update_protocol.md`)。
+
+AI 作業者向けの主入口は `AGENTS.md` です。`CLAUDE.md` は `AGENTS.md` への最小ポインタで、
+ここ(README.md)はリポジトリの目的・思想・構成を説明する文書であり、AI 作業者の具体的な
+読む順序は `AGENTS.md` に譲ります。いずれもルール本文の正本ではなく、`core/` と各
+`works/<業務名>/strong/` へ案内するだけです。
 
 ## やらないこと
 
