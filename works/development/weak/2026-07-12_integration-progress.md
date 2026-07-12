@@ -23,16 +23,18 @@
 - コミット2(strong 5ファイル、ハッシュ: fb98bfd): `development_policy.md`、`development_workflow.md`、`review_policy.md`、`testing_policy.md`、`boundaries.md` を移植。approval_boundaries.md は boundaries.md にリネーム(判断2)、Drafting vs. Delivery をインライン化(判断3)、整合性レビューを works/development 限定に再設計(判断7)。`strong/README.md` の見出しを「ファイル一覧と読む順序」へ変更
 - コミット3(ハッシュ: b22ab53): weak 背景ノート6件、weak/decisions 7件を原文のまま移植(参照先の一部を統合注記として追記)。旧リポジトリ固有の決定記録3件(starter-kit-migration、agents-entry-point、language-policy)を `works/development/weak/decisions/` へ凍結記録として保存(判断8)。未決の inbox 候補1件(quality-evidence-tooling)を work-kit `inbox/` へ移植し、現行パス・用語へ意味調整(判断6)
 - コミット4(ハッシュ: 8795fc8): `examples/ai-driven-dev-starter-kit/` 103ファイルをファイルシステム上で機械的にコピー(SHA-256で103/103一致確認済み)。`_MIGRATION_NOTE.md` のみ内容編集(統合注記追加、AGENTS.md サブツリー限定の説明節を追加、除外表の陳腐化修正、末尾の差分説明を「旧キット原本」と「2026-07-04時点スナップショット」を区別する表現へ)。zip 原本から `tools/quality_run.py`・`quality_report.py` を一時領域へ抽出し、SHA-256一致を確認したうえで `examples/ai-driven-dev-starter-kit/tools/` へ配置(examples 配下は最終105ファイル)。`docs/conversion/` 3件を `works/development/weak/` へ凍結記録として保存(migration_map・core_feedback・language_policy、本文一致確認済み)。コミット3で「コミット4で配置予定」としていた統合注記10ファイル+進行記録+inbox候補を現行表現へ更新
-- コミット5(本コミット): `AGENTS.md`・`CLAUDE.md` を新規作成(業務中立の6ステップナビゲーション、AI 作業者向け主入口とその最小ポインタ)。`README.md` に最小追記(works/development・examples・入口ファイルの役割分担)。`decisions/2026-07-12_agents-entry-point-adoption.md` を新規作成(採用理由・不採用案2件・development固有ルールを書かない理由・承認境界を記載)。`_MIGRATION_NOTE.md` の AGENTS.md 節を現在形へ更新し、ルート AGENTS.md と矛盾時の優先順位を明記(両ファイルで表現を一致)。`works/development/weak/decisions/2026-07-04_agents-entry-point.md` の凍結注記を更新(現行判断の参照先を明記。本文は無変更)
+- コミット5(ハッシュ: 6fae603): `AGENTS.md`・`CLAUDE.md` を新規作成(業務中立の6ステップナビゲーション、AI 作業者向け主入口とその最小ポインタ)。`README.md` に最小追記(works/development・examples・入口ファイルの役割分担)。`decisions/2026-07-12_agents-entry-point-adoption.md` を新規作成(採用理由・不採用案2件・development固有ルールを書かない理由・承認境界を記載)。`_MIGRATION_NOTE.md` の AGENTS.md 節を現在形へ更新し、ルート AGENTS.md と矛盾時の優先順位を明記(両ファイルで表現を一致)。`works/development/weak/decisions/2026-07-04_agents-entry-point.md` の凍結注記を更新(現行判断の参照先を明記。本文は無変更)
+
+- コミット6(本コミット): 参照切れ・整合性レビューを実施(Fable)。grep 検出は8語で計117件+完了済み作業の未来形表現2件、うち意図的な残存119件(凍結記録の原文・統合注記・進行記録・決定記録内の言及)、現行文書に残った未修正の旧参照は0件。参照先実在確認では、実在しない参照はすべて凍結注記・原文・文脈依存の言及に分類され、修正を要するものは0件。機械的修正は2ファイル・3箇所(development_policy.md 1項・2項、testing_policy.md 冒頭 — 旧英語版 core 由来の原則名「context を使い、根拠を示す」「重要な判断を説明する」を正本 core/01 の「文脈を参照し、参照元を明示する」「理由を出す」へ。コミット2で承認済みの調整類型の移植漏れ)。works/development 限定の整合性レビュー(観点1〜7)を初回実施し、判断が必要な不整合3件を inbox 候補として新規作成(agents-readme-path-gap、boundaries-category-naming、readme-works-listing)。strong 間の重大な矛盾なし。strong の原則名修正に対応する人間判断を `works/development/weak/decisions/2026-07-12_core-principle-name-alignment.md` に記録
 
 ## 未移植のファイル
 
-- 参照整合の grep 全数確認と development 限定の整合性レビュー実施(コミット6)
 - inbox 候補化(C-1、C-3〜C-8、全体版整合性レビュー)、統合の決定記録、残課題整理(コミット7)
 
 ## 判断待ちの点
 
-- なし(判断1〜8確定済み。各コミット前の変更対象の承認は都度行う)
+- コミット6の整合性レビューで返した inbox 候補3件(AGENTS.md の読み順と note_article の README 不在、boundaries.md のカテゴリ名の正本一致、README の works 一覧)。採否は人間判断
+- 統合計画時からの core 更新候補(C-1、C-3〜C-8)と全体版整合性レビューの候補化はコミット7で実施予定
 
 ## 発見した矛盾
 
@@ -52,10 +54,9 @@
 
 ## 次に再開する場所
 
-- コミット6「参照切れ・整合性レビュー」の変更・実施計画提示から
+- コミット7「判断記録・残課題の整理」の変更対象提示から
 
 ## 確認・テストが必要な項目
 
-- コミット6: 旧リポジトリ名・docs/conversion/・英語節名・approval_boundaries の残存 grep(examples/ 配下の
-  原文保存部分は対象外。_MIGRATION_NOTE.md のみ対象)
-- コミット6: works/development 限定の整合性レビューの初回実施
+- (完了・コミット6)旧リポジトリ名・docs/conversion/・英語節名・approval_boundaries の残存 grep、
+  works/development 限定の整合性レビューの初回実施。結果は「完了した移植」のコミット6の項を参照
