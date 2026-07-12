@@ -1,7 +1,7 @@
 # 旧スターターキットのプロンプト設計背景メモ(凍結記録)
 
 > 統合注記(2026-07-12): 旧 context-ai-development-kit の `works/development/weak/` から原文のまま移植。
-> 本文中の `docs/conversion/migration_map.md` は `works/development/weak/2026-07-04_migration-map.md`(凍結記録・コミット4で配置予定)を指す。
+> 本文中の `docs/conversion/migration_map.md` は `works/development/weak/2026-07-04_migration-map.md`(凍結記録)を指す。
 > 本文中の `decisions/2026-07-04_starter-kit-migration.md`(旧リポジトリのトップレベル decisions/)は `works/development/weak/decisions/2026-07-04_starter-kit-migration.md`(凍結記録)を指す。
 
 - 日付: 2026-07-04(旧 AI駆動開発スターターキットからの移行時に作成)

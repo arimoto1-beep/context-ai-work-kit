@@ -2,8 +2,8 @@
 
 > 統合注記(2026-07-12): 旧 context-ai-development-kit の `works/development/weak/decisions/` から原文のまま移植。
 > 本文中の `approval_boundaries.md` は、2026-07-12 の統合コミット2で `boundaries.md` にリネームされた現行ファイルに相当する。
-> 本文中の `docs/conversion/migration_map.md` は `works/development/weak/2026-07-04_migration-map.md`(凍結記録・コミット4で配置予定)を指す。
-> 本文中の `docs/conversion/core_feedback.md` は `works/development/weak/2026-07-04_core-feedback.md`(凍結記録・コミット4で配置予定)を指す。
+> 本文中の `docs/conversion/migration_map.md` は `works/development/weak/2026-07-04_migration-map.md`(凍結記録)を指す。
+> 本文中の `docs/conversion/core_feedback.md` は `works/development/weak/2026-07-04_core-feedback.md`(凍結記録)を指す。
 
 - 日付: 2026-07-04
 - 決定者: 人間(依頼者)

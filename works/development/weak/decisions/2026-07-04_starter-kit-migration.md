@@ -1,8 +1,8 @@
 # 決定記録: スターターキット移行の分類結果を採用
 
 > 凍結記録(2026-07-12 統合): これは旧 context-ai-development-kit における決定記録であり、現行 context-ai-work-kit の決定ではない。移行履歴として保存する。
-> 本文中の `docs/conversion/migration_map.md` は `works/development/weak/2026-07-04_migration-map.md`(凍結記録・コミット4で配置予定)を指す。
-> 本文中の `docs/conversion/core_feedback.md`(FB-005)は `works/development/weak/2026-07-04_core-feedback.md`(凍結記録・コミット4で配置予定)を指す。
+> 本文中の `docs/conversion/migration_map.md` は `works/development/weak/2026-07-04_migration-map.md`(凍結記録)を指す。
+> 本文中の `docs/conversion/core_feedback.md`(FB-005)は `works/development/weak/2026-07-04_core-feedback.md`(凍結記録)を指す。
 
 - 日付: 2026-07-04
 - 決定者: 人間(依頼者)

@@ -1,7 +1,7 @@
 # 補足: スターターキットの重要な目的は AI 作業の見える化・追える化
 
 > 統合注記(2026-07-12): 旧 context-ai-development-kit の `works/development/weak/` から原文のまま移植。
-> 本文中の `docs/conversion/migration_map.md` は `works/development/weak/2026-07-04_migration-map.md`(凍結記録・コミット4で配置予定)を指す。
+> 本文中の `docs/conversion/migration_map.md` は `works/development/weak/2026-07-04_migration-map.md`(凍結記録)を指す。
 
 - 日付: 2026-07-04
 - 種別: 背景メモ(依頼者による目的の補足)
