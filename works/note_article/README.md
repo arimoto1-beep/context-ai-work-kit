@@ -33,6 +33,20 @@ context hook が必要になったときに `core/04_context_hooks.md` に従っ
 3. `weak/` は必要になったときに検索して参照する。毎回全部読む必要はない。
 4. 成果物は `drafts/` に置く(`strong/workflow.md` 参照)。
 
+## 共通weak(shared/weak/)の参照
+
+まだ用途が決まっていない AI との会話原文は、この業務の weak/ ではなく
+共通 source(`shared/weak/` および非公開の `_local/shared/weak/`)にあります
+(→ `shared/weak/README.md`)。
+
+- 記事候補を探すとき、必要に応じて共通 hook を確認してよい
+- 関係しそうな hook を見つけたら、hook が参照する元の source(原文)へ戻る
+- hook だけを読んで記事内容を確定しない(→ `core/04_context_hooks.md`)
+- source に存在しない内容を補って記事化しない
+- すべての会話を自動的に記事候補として扱わない。記事候補として採用するかは
+  人間が判断する
+- 採用された後の企画・判断は、この業務の weak/(`decisions/`・`notes/`)へ記録する
+
 ## このディレクトリに置かないもの
 
 - 汎用的な作業原則 — それは `core/` の役割です。

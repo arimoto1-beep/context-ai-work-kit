@@ -62,13 +62,25 @@ works/                    # 業務別コンテキスト(1業務1ディレクト�
       hooks/              #   context hook(→ core/04_context_hooks.md)
   development/            #   業務例: ソフトウェア開発(strong/・weak/)
   note_article/           #   業務例: note記事作成(strong/・weak/・drafts/)
+shared/                   # 業務をまたいで参照する context
+  weak/                   #   共通の弱いコンテキスト(会話原文 source と hook)
+    sources/              #     会話原文。公開可能と人間が確認したものだけ
+    hooks/                #     source へ戻る context hook(→ core/04_context_hooks.md)
+_local/                   # 非公開の実データ(個人の会話原文・hook)。.gitignore で追跡対象外
 examples/                 # 参考資産(旧キット原文など。従う context ではない)
+  shared_weak/            #   shared/weak を試せる公開サンプル(テンプレート付き)
 decisions/                # キット全体・core・リポジトリ運用に関する判断記録
 inbox/                    # AIが返した更新候補の受け皿(人間が処理する)
 ```
 
 業務固有の判断記録は `works/<業務名>/weak/decisions/`、キット全体に関わる
 判断記録は `decisions/` に置きます(→ `core/03_update_protocol.md`)。
+
+`shared/weak/` は、特定の業務に属さない弱いコンテキスト(まだ用途が決まって
+いない AI との会話原文=source と、そこへ戻る hook)の置き場です。業務固有の
+判断・記録は従来どおり `works/<業務名>/weak/` に置きます。hook は原文の代替では
+なく、原文へ戻る入口です。個人的な実データは追跡対象外の `_local/` に置き、
+公開サンプルは `examples/shared_weak/` で試せます(→ `shared/weak/README.md`)。
 
 AI 作業者向けの主入口は `AGENTS.md` です。`CLAUDE.md` は `AGENTS.md` への最小ポインタで、
 ここ(README.md)はリポジトリの目的・思想・構成を説明する文書であり、AI 作業者の具体的な

@@ -9,7 +9,9 @@
 4. 各 `works/<業務名>/strong/README.md` を読み、指示された順序で `strong/` 一式を読む。
    ここが、その業務で AI が原則として従う正本です。
 5. `works/<業務名>/weak/` は必要になったときだけ検索・参照します。
-   毎回全部読む必要はありません。
+   毎回全部読む必要はありません。業務をまたぐ会話原文(source)とその hook は
+   `shared/weak/` にあり、同じく必要になったときだけ参照します
+   (→ `shared/weak/README.md`)。
 6. `core/` または `works/*/strong/` の変更が必要だと考えた場合、直接変更せず
    `inbox/` へ更新候補を返します(`core/03_update_protocol.md` 参照)。
 
